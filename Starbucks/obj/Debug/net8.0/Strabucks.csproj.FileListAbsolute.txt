@@ -1,0 +1,14 @@
+C:\Users\paket8d\source\repos\Strabucks\bin\Debug\net8.0\Strabucks.exe
+C:\Users\paket8d\source\repos\Strabucks\bin\Debug\net8.0\Strabucks.deps.json
+C:\Users\paket8d\source\repos\Strabucks\bin\Debug\net8.0\Strabucks.runtimeconfig.json
+C:\Users\paket8d\source\repos\Strabucks\bin\Debug\net8.0\Strabucks.dll
+C:\Users\paket8d\source\repos\Strabucks\bin\Debug\net8.0\Strabucks.pdb
+C:\Users\paket8d\source\repos\Strabucks\obj\Debug\net8.0\Strabucks.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\paket8d\source\repos\Strabucks\obj\Debug\net8.0\Strabucks.AssemblyInfoInputs.cache
+C:\Users\paket8d\source\repos\Strabucks\obj\Debug\net8.0\Strabucks.AssemblyInfo.cs
+C:\Users\paket8d\source\repos\Strabucks\obj\Debug\net8.0\Strabucks.csproj.CoreCompileInputs.cache
+C:\Users\paket8d\source\repos\Strabucks\obj\Debug\net8.0\Strabucks.dll
+C:\Users\paket8d\source\repos\Strabucks\obj\Debug\net8.0\refint\Strabucks.dll
+C:\Users\paket8d\source\repos\Strabucks\obj\Debug\net8.0\Strabucks.pdb
+C:\Users\paket8d\source\repos\Strabucks\obj\Debug\net8.0\Strabucks.genruntimeconfig.cache
+C:\Users\paket8d\source\repos\Strabucks\obj\Debug\net8.0\ref\Strabucks.dll
